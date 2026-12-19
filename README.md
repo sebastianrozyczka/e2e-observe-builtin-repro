@@ -19,4 +19,4 @@ npm test
 
 Expected: on `chromium`, `screen.tree()` fails with `EVALUATE_FAILED`, as the locator does. `npx e2e run --target chromium` then exits 1, not 3.
 
-Checked with e2e 0.27.0-nightly-20261218142821 and @e2e-dev/web 0.18.0-nightly-20261218142821 from npm, on Node 26. The direct-CDP Chromium engine is not in a stable release yet, so this repo pins the nightly.
+Checked with e2e 0.27.0-nightly-20261219031729 and @e2e-dev/web 0.18.0-nightly-20261219031729 from npm, on Node 26. The direct-CDP Chromium engine is not in a stable release yet, so this repo pins the nightly.
